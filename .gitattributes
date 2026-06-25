@@ -1,0 +1,21 @@
+# Normalize all text files to LF on commit.
+# This ensures consistent line endings when the project is cloned
+# on any OS (Windows, macOS, Linux) or run on a hosting platform.
+
+* text=auto eol=lf
+
+# Explicitly binary — do not normalize these
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.avif binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
+*.eot binary
+*.pdf binary
+*.zip binary
